@@ -1,0 +1,216 @@
+/* Global Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body, html {
+  height: 100%;
+  background: linear-gradient(to bottom, #e4a2c4, #f8c5c9, #e5a978);
+  color: #3e2c21;
+}
+
+.user-msg {
+  align-self: flex-end;
+  background-color: #9648a4;
+  color: white;
+  padding: 0.6rem;
+  border-radius: 1rem 1rem 0 1rem;
+  max-width: 75%;
+}
+
+.bot-msg {
+  align-self: flex-start;
+  background-color: #fff5e6;
+  color: #65432e;
+  padding: 0.6rem;
+  border-radius: 1rem 1rem 1rem 0;
+  max-width: 75%;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+  min-height: 100vh;
+}
+
+.header{
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.logo {
+  width: 52px;
+  height: 52px;
+  border-radius: 30%;
+  background: linear-gradient(135deg, #b07ae1, #9648a4, #f0b7d8);
+  color: rgb(245, 241, 241);
+  -webkit-text-stroke: 0.7px #4d054d;
+  font-weight: bold;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+  /* margin-top: 0 rem; */
+  border: 2px solid #4a0979;
+}
+
+.logo:hover {
+  background: linear-gradient(135deg, #b07ae1, #9648a4, #f0b7d8);
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 900;
+  margin-top: 1rem;
+  color: #3e2c21;
+  -webkit-text-stroke: 0.5px #4a0979;
+}
+
+.title:hover {
+  color: black;
+  text-shadow: 0 0 10px rgba(121, 113, 119, 0.5);
+  -webkit-text-stroke: 0.7px #a13fae;
+  cursor: default;
+}
+
+.tagline {
+  font-size: 1.1rem;
+  color: #8b5e34;
+  margin-bottom: 1.5rem;
+}
+
+.chat-card {
+  background-color: rgba(159, 152, 152, 0.15);
+  backdrop-filter: blur(8px);
+  border: 1px solid #4a0979;
+  padding: 1rem;
+  border-radius: 1rem;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+  max-width: 900px;
+  width: 100%;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.chat-card:hover {
+  border-color: #c265ce; /* subtle border highlight */
+}
+
+.chat-box {
+  flex-grow: 1;
+  max-height: 390px;
+  overflow-y: auto;
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.chat-box::-webkit-scrollbar {
+    width: 0px;
+    background: transparent;
+}
+
+.input-group {
+  display: flex;
+  gap: 0.5rem;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 0.7rem 1rem;
+  border-radius: 50px;
+  background-color: rgba(74, 9, 121, 0.1); /* transparent purple */
+  color: white;
+  border: 2px solid white;
+  font-size: 1rem;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(4px);
+  transition: all 0.3s ease;
+}
+
+input[type="text"]::placeholder {
+  color: rgba(62, 44, 33, 0.6); /* default faded color */
+  font-weight: 400;
+  transition: color 0.1s ease;   /* smooth transition */
+}
+
+input[type="text"]:focus::placeholder {
+  color: rgba(249, 234, 220, 0.632); /* lighter on focus */
+}
+
+input[type="text"]:hover{
+    background-color: rgba(74, 9, 121, 0.2); /* slightly more visible on hover */
+}
+
+input[type="text"]:focus {
+  outline: none;
+  border-color: white; /* soft pink border on focus */
+  background-color: rgba(74, 9, 121, 0.4);
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.2);
+}
+
+.icon-buttons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.icon-button {
+  width: 45px;
+  height: 45px;
+  background-color: rgba(74, 9, 121, 0.2); /* transparent purple */
+  color: white;
+  border: 2px solid white;
+  border-radius: 50%;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
+.icon-button:hover {
+  background-color: rgba(74, 9, 121, 0.4); /* more visible on hover */
+  transform: scale(1.1);
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+}
+
+.media-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.travel-image {
+  width: 120px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 0.5rem;
+  box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+
+.travel-video {
+  border: none;
+  border-radius: 0.5rem;
+  box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+
+footer {
+  margin-top: 0.5rem;
+  color: #8b5e34;
+  font-size: 0.9rem;
+  text-align: center;
+}

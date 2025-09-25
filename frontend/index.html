@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trip Tuner</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+
+<body>
+    <main class="app">
+        <!-- Logo -->
+        <div class="logo">TT</div>
+
+        <!-- Title -->
+        <h1 class="title">Trip Tuner</h1>
+        <p class="tagline">Your Casual Travel Buddy Agent is Here!</p>
+
+        <!-- Chat Container -->
+        <div class="chat-card">
+            <div id="chat-box" class="chat-box"></div>
+
+            <div class="input-group">
+                <input type="text" id="user-input" placeholder="Ask Trip Tuner about your trip..." />
+                <div class="icon-buttons">
+                    <button onclick="sendMessage()" class="icon-button" title="Send">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                    <button onclick="startVoice()" class="icon-button" title="Voice Input">
+                        <i class="fas fa-microphone"></i>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer>~ Designed for casual travel planning ~</footer>
+    </main>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
