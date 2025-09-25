@@ -1,8 +1,7 @@
-# 🌍 Trip Tuner — Your Casual Travel Buddy Agent is Here! 🧳✨
+# 🌍 Trip Tuner — Your Casual Travel Buddy Agent is Here! 
 
 Trip Tuner is a fun and factual travel assistant powered by **Mistral-7B** and **Wikipedia**. It chats with users, gives real location-based travel suggestions, and fetches summaries of famous places — all using **free and open resources**.
 
-> ✅ No paid APIs required  
 > ✅ Uses local LLM (Mistral) for chatty replies  
 > ✅ Pulls real-time facts from Wikipedia  
 > ✅ Optional image/video preview from Google/Youtube  
@@ -10,11 +9,11 @@ Trip Tuner is a fun and factual travel assistant powered by **Mistral-7B** and *
 
 ---
 
-## 🧠 Tech Stack
+## Tech Stack
 
 | Layer       | Technology                                                                              |
 |-------------|----------------------------------------------------------------------------             |
-| Frontend    | HTML, CSS (custom), JavaScript (Vanilla)                                                |
+| Frontend    | HTML, CSS (custom), JavaScript                                                          |
 | Backend     | Python, Flask, Flask-CORS                                                               |
 | AI Model    | [Mistral-7B Instruct v0.2](https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.2)   |
 | Data Source | [Wikipedia API](https://pypi.org/project/wikipedia/)                                    |
@@ -22,7 +21,7 @@ Trip Tuner is a fun and factual travel assistant powered by **Mistral-7B** and *
 
 ---
 
-## ✨ Features
+## Features
 
 - 🔍 **Ask About Any Place** — "Temples in Khajuraho", "Forts in Jaipur", "Beaches in Goa"
 - 🧠 **Chatty LLM-Powered Responses** — Friendly, natural replies powered by Mistral
@@ -33,14 +32,14 @@ Trip Tuner is a fun and factual travel assistant powered by **Mistral-7B** and *
 ---
 
 
-### project structure
+## Project Structure
 
+```
 trip-tuner/
 ├── backend/
-|   ├── app.py
-|   ├── .env
-|   ├── requirements.txt
-|   └── .gitignore
+│   ├── app.py                  # Flask app with LLM + Wikipedia
+│   ├── .env                    # HuggingFace token and config
+│   ├── requirements.txt        # Python dependencies
 │
 ├── frontend/
 │   ├── index.html              # Main chat UI
@@ -48,6 +47,8 @@ trip-tuner/
 │   ├── script.js               # Chat logic
 │
 └── README.md                   # You're here!
+```
+
 
 ---
 
